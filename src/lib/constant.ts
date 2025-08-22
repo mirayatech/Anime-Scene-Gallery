@@ -15,10 +15,48 @@ export const ANIMATION_CONFIG = {
   },
 } as const;
 
+// Updated Anime titles with quotes and GIFs
 export const ANIME_TITLES: AnimeTitle[] = [
-  { id: "demonSlayer", displayName: "demon slayer" },
-  { id: "silentVoice", displayName: "a silent voice" },
-  { id: "attackOnTitan", displayName: "attack on titan" },
-  { id: "spiritedAway", displayName: "spirited away" },
-  { id: "bunnyGirl", displayName: "Rascal Does Not Dream" },
+  { 
+    id: "demonSlayer", 
+    displayName: "Demon Slayer", 
+    quote: "Keep moving forward, no matter the pain.", 
+    gif: "/gifs/demonSlayer.gif",
+    character: "Tanjiro Kamado"
+  },
+  { 
+    id: "silentVoice", 
+    displayName: "A Silent Voice", 
+    quote: "Even silence can be loud.", 
+    gif: "/gifs/silentVoice.gif",
+    character: "Shouko Nishimiya"
+  },
+  {
+    id: "yourName",
+    displayName: "Your Name",
+    quote: "I wish I could see you again.",
+    gif: "/gifs/yourName.gif",
+    character: "Taki Tachibana"
+  },
+  { 
+    id: "attackOnTitan", 
+    displayName: "Attack on Titan", 
+    quote: "If you win, you live. If you lose, you die. If you don’t fight, you can’t win!", 
+    gif: "/gifs/attackOnTitan.gif",
+    character: "Eren Yeager"
+  },
+  { 
+    id: "spiritedAway", 
+    displayName: "Spirited Away", 
+    quote: "Once you do something, you never forget. Even if you can’t remember.", 
+    gif: "/gifs/spiritedAway.gif",
+    character: "Chihiro Ogino"
+  },
+  { 
+    id: "bunnyGirl", 
+    displayName: "Rascal Does Not Dream", 
+    quote: "We can’t change the past, but we can shape the future.", 
+    gif: "/gifs/bunnyGirl.gif",
+    character: "Mai Sakurajima"
+  },
 ];
