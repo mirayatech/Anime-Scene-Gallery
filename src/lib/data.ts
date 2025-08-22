@@ -13,6 +13,9 @@ import spiritedAway3 from "/spirited-away-3.gif";
 import bunnyGirl1 from "/bunny-girl-1.gif";
 import bunnyGirl2 from "/bunny-girl-2.gif";
 import bunnyGirl3 from "/bunny-girl-3.gif";
+import yourName1 from "/yourName1.gif";
+import yourName2 from "/yourName2.gif";
+import yourName3 from "/yourName3.gif";
 
 export type AnimeSceneEntry = {
   src: string;
@@ -102,6 +105,26 @@ export const data: Record<string, AnimeSceneEntry[]> = {
       rotate: -7,
     },
   ],
+  yourName: [
+    {
+      src: yourName1,
+      offsetX: -450,
+      offsetY: 100,
+      rotate: -2,
+    },
+    {
+      src: yourName2,
+      offsetX: -100,
+      offsetY: -20,
+      rotate: -3,
+    },
+    {
+      src: yourName3,
+      offsetX: 350,
+      offsetY: 250,
+      rotate: 2,
+    },
+  ],
   bunnyGirl: [
     {
       src: bunnyGirl1,
@@ -121,5 +144,6 @@ export const data: Record<string, AnimeSceneEntry[]> = {
       offsetY: 250,
       rotate: 2,
     },
+    
   ],
 };

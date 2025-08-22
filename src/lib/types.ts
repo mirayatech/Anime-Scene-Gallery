@@ -6,4 +6,7 @@ export type MousePosition = {
 export type AnimeTitle = {
   id: string;
   displayName: string;
+  quote: string;
+  gif: string;
+  character: string;
 };
