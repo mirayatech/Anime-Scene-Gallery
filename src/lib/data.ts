@@ -4,9 +4,9 @@ import demonSlayer3 from "/demon-slayer-3.gif";
 import silentVoice1 from "/silent-voice-1.gif";
 import silentVoice2 from "/silent-voice-2.gif";
 import silentVoice3 from "/silent-voice-3.gif";
-import attackOnTitan1 from "/attack-on-titan-1.gif";
-import attackOnTitan2 from "/attack-on-titan-2.gif";
-import attackOnTitan3 from "/attack-on-titan-3.gif";
+import dandadan1 from "/dandadan-1.gif";
+import dandadan2 from "/dandadan-2.gif";
+import dandadan3 from "/dandadan-3.gif";
 import spiritedAway1 from "/spirited-away-1.gif";
 import spiritedAway2 from "/spirited-away-2.gif";
 import spiritedAway3 from "/spirited-away-3.gif";
@@ -64,21 +64,21 @@ export const data: Record<AnimeId, AnimeSceneEntry[]> = {
       rotate: -2,
     },
   ],
-  attackOnTitan: [
+  dandadan: [
     {
-      src: attackOnTitan1,
+      src: dandadan1,
       offsetX: -420,
       offsetY: -110,
       rotate: -5,
     },
     {
-      src: attackOnTitan2,
+      src: dandadan3,
       offsetX: 50,
       offsetY: -200,
       rotate: 4,
     },
     {
-      src: attackOnTitan3,
+      src: dandadan2,
       offsetX: 450,
       offsetY: 20,
       rotate: 10,

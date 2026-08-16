@@ -17,8 +17,8 @@ export const ANIMATION_CONFIG = {
 
 export const ANIME_TITLES: AnimeTitle[] = [
   { id: "demonSlayer", displayName: "demon slayer" },
+  { id: "dandadan", displayName: "dandadan" },
   { id: "silentVoice", displayName: "a silent voice" },
-  { id: "attackOnTitan", displayName: "attack on titan" },
   { id: "spiritedAway", displayName: "spirited away" },
   { id: "bunnyGirl", displayName: "rascal does not dream" },
 ];

@@ -6,7 +6,7 @@ export type MousePosition = {
 export type AnimeId =
   | "demonSlayer"
   | "silentVoice"
-  | "attackOnTitan"
+  | "dandadan"
   | "spiritedAway"
   | "bunnyGirl";
 
