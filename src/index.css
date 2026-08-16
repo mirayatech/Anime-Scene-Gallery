@@ -7,13 +7,36 @@
   line-height: 1.5;
   font-weight: 400;
 
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+  color-scheme: light dark;
+  color: rgba(0, 0, 0, 0.87);
+  background-color: #fafafa;
+
+  /* Layered so the falloff is gradual: a hairline ring for edge definition,
+     then progressively wider/fainter layers for diffuse ambient depth. */
+  --shadow-card:
+    0 0 0 1px rgba(0, 0, 0, 0.05),
+    0 2px 6px rgba(0, 0, 0, 0.04),
+    0 8px 20px rgba(0, 0, 0, 0.06),
+    0 20px 48px rgba(0, 0, 0, 0.08);
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: rgba(255, 255, 255, 0.87);
+    background-color: #242424;
+
+    /* Black shadows barely register on a dark background, so edge definition
+       comes from a white ring instead; the soft layers stay for lift. */
+    --shadow-card:
+      0 0 0 1px rgba(255, 255, 255, 0.08),
+      0 8px 20px rgba(0, 0, 0, 0.4),
+      0 20px 48px rgba(0, 0, 0, 0.32);
+  }
 }
 
 body {

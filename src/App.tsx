@@ -21,8 +21,8 @@ const App = () => {
   return (
     <main className="relative flex w-screen flex-col items-center justify-center">
       <h1 className="sr-only">Anime Scene Gallery</h1>
-      <Toaster />
-      <div className="flex flex-col items-center justify-center gap-4 text-nowrap text-5xl font-black uppercase text-zinc-300 *:cursor-default md:text-7xl">
+      <Toaster theme="system" />
+      <div className="flex flex-col items-center justify-center gap-4 text-nowrap text-5xl font-black uppercase text-zinc-400 *:cursor-default md:text-7xl dark:text-zinc-300">
         {ANIME_TITLES.map((title) => (
           <AnimeTitleText
             key={title.id}

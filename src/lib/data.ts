@@ -32,13 +32,13 @@ export const data: Record<AnimeId, AnimeSceneEntry[]> = {
       rotate: -8,
     },
     {
-      src: demonSlayer2,
+      src: demonSlayer3,
       offsetX: -10,
       offsetY: -300,
       rotate: 2,
     },
     {
-      src: demonSlayer3,
+      src: demonSlayer2,
       offsetX: 430,
       offsetY: -100,
       rotate: -4,

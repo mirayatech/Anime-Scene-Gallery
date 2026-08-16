@@ -16,7 +16,7 @@ export const AnimePreview = ({
   mousePosition,
 }: AnimePreviewProps) => (
   <motion.div
-    className="absolute flex aspect-[3/2] w-64 items-center justify-center overflow-hidden rounded-xl shadow-xl"
+    className="absolute flex aspect-[3/2] w-72 items-center justify-center overflow-hidden rounded-[2rem] shadow-[shadow:var(--shadow-card)]"
     initial={{
       scale: 0,
       opacity: 0,
